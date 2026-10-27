@@ -1,0 +1,19 @@
+
+# Entorno de Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Bases de datos locales: conservarlas en el ordenador
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuración y secretos
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Archivos temporales y registros
+*.log
+.DS_Store
